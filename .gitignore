@@ -1,0 +1,35 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+# Large raw datasets
+Datasets/**/*.log
+Datasets/**/*.npz
+Datasets/**/*.pcap
+Datasets/**/*.pcap_ISCX.csv
+
+# Large HDFS CSV files
+Datasets/HDFS/Event_traces.csv
+Datasets/HDFS/Event_occurrence_matrix.csv
+Datasets/HDFS/anomaly_label.csv
